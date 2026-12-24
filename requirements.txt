@@ -1,6 +1,7 @@
---no-binary psycopg2,numpy
+--no-binary psycopg2,numpy,lxml
 flask==3.0.3
 psycopg2==2.9.9
 numpy==1.26.4
+lxml==5.2.2
 flake8==7.1.1
 pytest==8.3.3
