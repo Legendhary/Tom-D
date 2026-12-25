@@ -37,6 +37,6 @@ jobs:
         with:
           context: .
           push: false
-          tags: Tom-D:ci
+          tags: catalog-service:ci
           cache-from: type=gha
           cache-to: type=gha,mode=max
